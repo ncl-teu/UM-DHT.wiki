@@ -1,4 +1,4 @@
-# plab-mdht
+# UM-DHT
 - 主に，IPFS/libp2pにおいて，階層型DHT上でコンテンツルックアップを
   - より高速に
   - churn耐性をもつ
