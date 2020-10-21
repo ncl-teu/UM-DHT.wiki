@@ -1,6 +1,9 @@
 # PeerSimについて
 - [ここ](http://peersim.sourceforge.net/)からダウンロードできる．Javaで実装されている．
 
+# 各種参考
+- http://peersim.sourceforge.net/#docs
+
 # コンパイル（ビルド）について：
 - 要は，djep-1.0.0.jar;jep-2.3.0.jar;peersim-1.0.5.jar;peersim-doclet.jarをclasspathに突っ込んでコンパイルすればよい．
 - antのbuild.xmlが入っているようなので，antでビルドができます．でもその前に，[ant](https://ant.apache.org/)を入れる必要があります．
@@ -10,5 +13,7 @@
 
 
 # 実行について
-- 例: 
+- 例: windows 
 `java -cp djep-1.0.0.jar;jep-2.3.0.jar;peersim-1.0.5.jar;peersim-doclet.jar peersim.Simulator example/config-example1.txt`
+- 例: Linux
+`java -cp djep-1.0.0.jar:jep-2.3.0.jar;peersim-1.0.5.jar;peersim-doclet.jar peersim.Simulator example/config-example1.txt`
