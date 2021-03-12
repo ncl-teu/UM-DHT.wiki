@@ -9,5 +9,6 @@
     - シグナルやバリアなどの同期や順序付けのプリミティブを利用して，分散ステートマシンをモデル化します．
     - ネットワーク・トラフィック・シェーピング・ポリシーをプログラム的に適用し，テスト実行中に変更して様々なネットワーク条件をシミュレートすることができます．
 # Installについて
+- makeとgcc, golang, dockerをインストールしておく必要がある．
 - [ここ](https://docs.testground.ai/getting-started)をみて，`make install`　をしたあと，
 ``go build``と``sudo cp testground /usr/local/bin``　をする．するとtestgroundコマンドが使える．
