@@ -12,3 +12,11 @@
 - makeとgcc, golang, dockerをインストールしておく必要がある．
 - [ここ](https://docs.testground.ai/getting-started)をみて，`make install`　をしたあと，
 ``go build``と``sudo cp testground /usr/local/bin``　をする．するとtestgroundコマンドが使える．
+- libp2pのtestgroundコードをとってくる．
+ ``git clone https://github.com/adlrocha/libp2p-test-plans/``
+- ~/testground/libp2p-test-plansにて，dhtをimportする．
+   ``  testground plan import --from dht/ --name dht ``
+- そしてdaemonを起動
+    ``testground daemon``
+- testgroundのlibp2pを実行．~/testground/libp2p-test-plans/dht/内にて実行
+  ``testground run composition -f compositions/template.toml``
