@@ -16,4 +16,4 @@
 - 例: windows 
 `java -cp djep-1.0.0.jar;jep-2.3.0.jar;peersim-1.0.5.jar;peersim-doclet.jar peersim.Simulator example/config-example1.txt`
 - 例: Linux
-`java -cp djep-1.0.0.jar:jep-2.3.0.jar;peersim-1.0.5.jar;peersim-doclet.jar peersim.Simulator example/config-example1.txt`
+`java -cp djep-1.0.0.jar:jep-2.3.0.jar:peersim-1.0.5.jar:peersim-doclet.jar peersim.Simulator example/config-example1.txt`
