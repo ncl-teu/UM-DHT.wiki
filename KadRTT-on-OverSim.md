@@ -11,7 +11,7 @@
     `make makefiles`  
     `make`  
 2. **OverSim上での開発ソースコードのビルド**
-    - mingwcmdから，OverSimディレクトリにてmakeにてソースコード全部をコンパイル
+    - mingwcmdから，omnetpp-4.2.2ディレクトリにてmakeにてソースコード全部をコンパイル
     - cd して，omnetのディレクトリにいってoversim.shを叩く． ↓が，oversim.shの中身（自分で作成してください）．   
         `cd ../OverSim`  
         `cd simulations`  
